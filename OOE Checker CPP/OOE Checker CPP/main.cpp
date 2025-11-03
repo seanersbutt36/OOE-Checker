@@ -27,6 +27,7 @@ int main() {
 		if (*p == 0) {
 			double n = stod(input);  // Convert string to a double value.
 
+			// Check if the input is a number with a decimal. Else, check if the number is odd or even.
 			if (hasDecimal(n)) {
 				cout << "The number must be an integer." << endl;
 				cout << "Pick another number or type in 'Q' to exit: ";
@@ -44,6 +45,7 @@ int main() {
 			}
 		}
 		else {
+			// Exit the program if the user inputted the characters 'q' or 'Q'.
 			if (*p == 'q' || *p == 'Q') {
 				pass = true;
 			}
